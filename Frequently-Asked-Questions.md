@@ -1,0 +1,24 @@
+#  Frequently Asked Questions 
+
+## Hardware Questions
+<details><summary>What is the video delay of the PVS-69?</summary>
+< 30ms
+</details>
+
+<details><summary>What is the difference between the Night Eagle 3 and the Foxeer?</summary>
+
+The Night Eagle 3 has much better low-light capabilities, as seen [here](https://www.youtube.com/watch?v=rHIdO5phEV0&ab_channel=catch22mania).
+
+</details>
+
+<details><summary>What is the difference between the V760A-3, V760A-5, and V780 screens?</summary>
+The V760A-3 is an 800*600 color 0.39-inch OLED panel, ~$115<br>
+The V760A-5 is an 1024*768 color 0.5-inch OLED panel, ~$160<br>
+The V780 is an 1024*768 color 0.5-inch OLED panel, with a much larger and higher quality lens than the V760A-5, ~$195
+</details>
+
+## Design Questions
+
+<details><summary>Can I only use one tube? If so, how?</summary>
+Yes, you are able to only use one tube, if you would like. When using two tubes, the tubes run in parallel from the power source, so by only wiring one tube up, it works as intended. At the moment, we do not have a bridge for just one tube, but it is in the pipeline.
+</details>
