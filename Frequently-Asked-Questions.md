@@ -1,4 +1,5 @@
 #  Frequently Asked Questions 
+Have a question that isn't answered here? Ask it in the `#faq-boi` channel in the discord!
 
 ## Hardware Questions
 <details><summary>What is the video delay of the PVS-69?</summary>
