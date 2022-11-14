@@ -8,7 +8,7 @@ Have a question that isn't answered here? Ask it in the [#faq-boi](https://disco
 
 <details><summary>What is the difference between the Night Eagle 3 and the Foxeer?</summary>
 
-The Night Eagle 3 has much better low-light capabilities, as seen [here](https://www.youtube.com/watch?v=rHIdO5phEV0&ab_channel=catch22mania).
+The Night Eagle 3 has much better low-light capabilities, as seen [in this video](https://www.youtube.com/watch?v=rHIdO5phEV0&ab_channel=catch22mania).
 
 </details>
 
@@ -16,6 +16,10 @@ The Night Eagle 3 has much better low-light capabilities, as seen [here](https:/
 The V760A-3 is an 800*600 color 0.39-inch OLED panel, ~$115<br>
 The V760A-5 is an 1024*768 color 0.5-inch OLED panel, ~$160<br>
 The V780 is an 1024*768 color 0.5-inch OLED panel, with a much larger and higher quality lens than the V760A-5, ~$195
+</details>
+
+<details><summary>What kinds of battery options are there?</summary>
+[See this writeup for more information](https://github.com/knack-69/PVS-69/blob/main/Choosing%20the%20Right%20Battery%20Setup%20for%20My%20PVS-69.pdf)
 </details>
 
 ## Design Questions
