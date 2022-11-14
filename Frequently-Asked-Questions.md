@@ -19,7 +19,9 @@ The V780 is an 1024*768 color 0.5-inch OLED panel, with a much larger and higher
 </details>
 
 <details><summary>What kinds of battery options are there?</summary>
+
 [See this writeup for more information](https://github.com/knack-69/PVS-69/blob/main/Choosing%20the%20Right%20Battery%20Setup%20for%20My%20PVS-69.pdf)
+
 </details>
 
 ## Design Questions
