@@ -1,6 +1,11 @@
 #  Frequently Asked Questions 
 Have a question that isn't answered here? Ask it in the [#faq-boi](https://discord.com/channels/958004730880213043/1031725953375801375) channel in the discord!
 
+## General Questions
+<details><summary>Do I need any coding/software knowledge to make a PVS-69?</summary>
+No, but you will need basic electronics experience (soldering, measuring voltages, etc.) or a knack to learn it.
+</details>
+
 ## Hardware Questions
 <details><summary>What is the video delay of the PVS-69?</summary>
 < 30ms
