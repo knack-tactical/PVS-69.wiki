@@ -6,6 +6,16 @@ Have a question that isn't answered here? Ask it in the [#faq-boi](https://disco
 No, but you will need basic electronics experience (soldering, measuring voltages, etc.) or a knack to learn it.
 </details>
 
+<details><summary>How do I download files from GitHub?</summary>
+
+To download all the files from GitHub, you can either clone the repository or download the .zip.
+![](https://github.com/knack-69/PVS-69/blob/main/.faq_pictures/downloading_files.png)
+
+To download a single file from GitHub, you can go to the specific file, like [this one](https://github.com/knack-69/PVS-69/blob/main/Gen3%20ECHO/STL/Gen3%20bridge%20backplate.stl) and click 'Download'
+![](https://github.com/knack-69/PVS-69/blob/main/.faq_pictures/download_single_file.png)
+
+</details>
+
 ## Hardware Questions
 <details><summary>What is the video delay of the PVS-69?</summary>
 < 30ms
