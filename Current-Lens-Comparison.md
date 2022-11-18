@@ -1,5 +1,5 @@
 ## Intro
-This is a little blurb about what the current lens options are and some examples of them working.
+This is a little blurb about what the current lens options are and some examples of them working. Choosing the lenses is still under development (as is the whole design), so don't go buying something expecting it to be the final part on the BOM, as it may not be.
 
 ## Lenses
 ### Stock Night Eagle 3 (NE3) lens
