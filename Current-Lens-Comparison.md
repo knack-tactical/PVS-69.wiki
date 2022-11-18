@@ -12,4 +12,5 @@ This lens is better than the stock NE3 lens as it's focal length can be changed 
 This lens is currently under development to implement it into the current tubes, but it may be superseded by next lens. It does seem to have much better light transmission properties compared to the Xenocam lens, but it isn't an M12 thread, so it will not thread directly into the NE3 body, so work is being done to make this lens work with the current tubes.
 
 ### [CS Mount F1.0 6mm lens](https://www.aliexpress.us/item/2251832775010362.html)
-This lens can be seen in action in [this video](https://www.youtube.com/watch?v=e3riD_4lbM0&ab_channel=VONSCHERFARMS) and *might* be the suggested lens moving forward. This will not work with the current tubes, but will work with the next generation of tubes.
+This lens can be seen in action in [this video](https://www.youtube.com/watch?v=e3riD_4lbM0&ab_channel=VONSCHERFARMS) and *might* be the suggested lens moving forward. This will not work with the current tubes, but will work with the next generation of tubes. Below is a comparison between the PVS-69 with CS Mount Lens (left) and a Gen 3 analog IIT (right) in an indoors example. 
+![PVS-69 with CS Mount Lens (left) | Gen 3 IIT (right)](https://github.com/knack-69/PVS-69/blob/main/.faq_pictures/cs_mount_digital.jpg)
