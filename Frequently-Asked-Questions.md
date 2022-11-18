@@ -39,6 +39,12 @@ The V780 is an 1024*768 color 0.5-inch OLED panel, with a much larger and higher
 
 </details>
 
+<details><summary>What lens options are there?</summary>
+
+[See this writeup for more information](https://github.com/knack-69/PVS-69/wiki/Current-Lens-Comparison)
+
+</details>
+
 ## Design Questions
 
 <details><summary>Can I only use one tube? If so, how?</summary>
