@@ -1,5 +1,5 @@
 #  Frequently Asked Questions 
-Have a question that isn't answered here? Ask it in the [#faq-boi](https://discord.com/channels/958004730880213043/1031725953375801375) channel in the discord!
+Have a question that isn't answered here? Ask it in the [#build-help](https://discord.com/channels/958004730880213043/1062084971730321441) channel in the discord!
 
 ## General Questions
 <details><summary>Do I need any coding/software knowledge to make a PVS-69?</summary>
